@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My first JavaScript</title>
+
+<!--Internal-->
+<!-- <script>
+    alert('This is first js');
+</script> -->
+</head>
+<style>
+    body{
+        text-align: center;
+    }
+    button{
+        padding: 10px;
+        margin: 5px;
+    }
+    #btn{
+        padding: 5px;
+        margin: 5px;
+    }
+    #conv{
+         padding: 5px;
+        margin: 5px;
+    }
+    #animalbtn{
+        padding: 5px;
+        margin: 5px;
+    }
+    #cnt{
+        padding: 5px;
+        margin: 5px;
+    }
+</style>
+<body>
+    <!--Inline-->
+    <!-- <button onclick="console.log('Hi friendss')">Click Me</button><br>
+     <button onclick="alert('bye friendss')">Click Here</button> -->
+     <h1 class="title">HELLO FRIENDSS</h1>
+     <button class="bt1">Change background color</button>
+     <button class="bt2">Increase font size</button>
+     <button class="reset">Reset</button>
+    <h1>Sound System</h1>
+     <button id="s1">Sound1</button>
+     <button id="s2">Sound2</button>
+     <button id="s3">Sound3</button>
+     <h1>Counter Application</h1>
+     <div id="counter">0</div>
+     <button id="inc">Increase</button>
+     <button id="dec">Decrease</button>
+     <button id="incbyten">Increase by 10</button>
+      <button id="res">Reset</button>
+      <h1>Age Eligibility Criteria</h1>
+      <form id="age-form">
+        <label for="ageval">Enter your age:</label>
+        <input  name="age" id="ageval" placeholder="enter your age">
+        <button type="submit" id="btn">check eligibility</button>
+      </form>
+      <h1>Results</h1>
+      <p id="result"></p>
+      <h1>Temperature Converter</h1>
+      <form id="temp-form">
+        <label for="tempval">Enter Temperature</label>
+        <input name="temp" id="tempval" placeholder="enter the temperature"><br><br>
+        <label for="convert">Convert to:</label>
+        <select id="tempcon" name="temp">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+        </select>
+        <button type="submit" id="conv">Convert</button>
+      </form>
+      <h2>Converted value:</h2>
+      <p id="vals"></p>
+      <h1>Know your Animal Sound</h1>
+      <p>Welcome to "Know your Animal Sound!"</p>
+      <input type="text" name="animal" id="animal" placeholder="enter the animal name">
+      <button id="animalbtn">Get Sound</button>
+      <h2>Sound Is:</h2>
+      <p id="sound"></p>
+      <h1>Countdown Timer</h1>
+      <p>Enter a time in seconds and start the Countdown</p>
+      <input  name="countdown" id="coun" placeholder="enter seconds" min="1"><br>
+      <button type="submit" id="cnt">Start Count down</button>
+      <p id="timer"></p>
+     <script src="script.js"></script>
+</body>
+</html>
